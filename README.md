@@ -11,7 +11,10 @@ it being right when it gave one. Calls come from:
   members' disclosed trades, insider buys, top funds' buys) and the rest drawn at random, and
   the agent must call every one;
 - the live paper portfolios' trades: each stock bought is a call that it beats SPY, each stock
-  sold as a bearish view a call that it trails.
+  sold as a bearish view a call that it trails;
+- the nightly theses on stocks: code turns the signals' evidence into a view, up (beats SPY) or
+  down (trails it), made by the code alone (signals), an agent team (team) or a single agent
+  (single), so the three can be compared.
 
 ## Files
 
